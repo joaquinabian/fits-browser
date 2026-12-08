@@ -1,0 +1,19 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\Classes\SystemFileAssociations\.fit\shell\FITSBrowser]
+@="Open with FITS Browser"
+
+[HKEY_CURRENT_USER\Software\Classes\SystemFileAssociations\.fit\shell\FITSBrowser\command]
+@="\"P:\\Python312\\pythonw.exe\" \"P:\\Python312\\programas\\fits_browser\\fits_browser.pyw\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\SystemFileAssociations\.fits\shell\FITSBrowser]
+@="Open with FITS Browser"
+
+[HKEY_CURRENT_USER\Software\Classes\SystemFileAssociations\.fits\shell\FITSBrowser\command]
+@="\"P:\\Python312\\pythonw.exe\" \"P:\\Python312\\programas\\fits_browser\\fits_browser.pyw\" \"%1\""
+
+[HKEY_CURRENT_USER\Software\Classes\SystemFileAssociations\.fts\shell\FITSBrowser]
+@="Open with FITS Browser"
+
+[HKEY_CURRENT_USER\Software\Classes\SystemFileAssociations\.fts\shell\FITSBrowser\command]
+@="\"P:\\Python312\\pythonw.exe\" \"P:\\Python312\\programas\\fits_browser\\fits_browser.pyw\" \"%1\""
